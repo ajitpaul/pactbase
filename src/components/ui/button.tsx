@@ -1,7 +1,11 @@
 import type { ComponentProps } from "react";
 import { cn } from "../../lib/cn";
 
-export function Button({ className, type = "button", ...props }: ComponentProps<"button">) {
+export function Button({
+  className,
+  type = "button",
+  ...props
+}: ComponentProps<"button">) {
   return (
     <button
       className={cn(
