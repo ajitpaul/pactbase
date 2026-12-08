@@ -1,19 +1,13 @@
 {
   "files": {
-    "includes": [
-      "src/**",
-      "vite.config.ts"
-    ]
+    "includes": ["src/**", "vite.config.ts"]
   },
   "formatter": {
     "enabled": true,
     "indentStyle": "space"
   },
   "linter": {
-    "enabled": true,
-    "rules": {
-      "recommended": true
-    }
+    "enabled": true
   },
   "assist": {
     "enabled": true
