@@ -1,0 +1,5 @@
+---
+description: Pactbase repository engineering rules
+alwaysApply: true
+---
+Read AGENTS.md, ARCHITECTURE.md and DESIGN.md. Follow the closest feature instructions and UI contracts. Do not duplicate server state in client stores. Run the documented checks and report failures accurately.
