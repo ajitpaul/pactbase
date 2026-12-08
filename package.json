@@ -11,11 +11,12 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "check": "biome check . && tsc --noEmit && pnpm check:architecture",
-    "test": "vitest run src",
+    "test": "vitest run src && pnpm test:tooling",
     "preview": "vite preview",
     "test:e2e": "playwright test",
     "check:architecture": "node scripts/check-architecture.mjs",
-    "init:project": "node scripts/init-project.mjs"
+    "init:project": "node scripts/init-project.mjs",
+    "test:tooling": "node --test scripts/*.test.mjs"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.80.0",
