@@ -14,7 +14,8 @@
     "test": "vitest run src",
     "preview": "vite preview",
     "test:e2e": "playwright test",
-    "check:architecture": "node scripts/check-architecture.mjs"
+    "check:architecture": "node scripts/check-architecture.mjs",
+    "init:project": "node scripts/init-project.mjs"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.80.0",
