@@ -3,7 +3,9 @@ import { expect, test } from "vitest";
 import { Button } from "./button";
 
 test("defaults to a non-submitting button", () => {
-  expect(renderToStaticMarkup(<Button>Save</Button>)).toContain('type="button"');
+  expect(renderToStaticMarkup(<Button>Save</Button>)).toContain(
+    'type="button"',
+  );
 });
 
 test("preserves native disabled semantics", () => {
