@@ -1,4 +1,5 @@
 import { Button } from "./components/ui/button";
+import { WelcomeForm } from "./features/welcome/welcome-form";
 import { usePreferences } from "./stores/preferences";
 
 export function App() {
@@ -11,6 +12,7 @@ export function App() {
       <Button aria-pressed={compact} onClick={() => setCompact(!compact)}>
         Compact layout
       </Button>
+      <WelcomeForm />
     </main>
   );
 }
